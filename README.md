@@ -1,7 +1,8 @@
 # Strong Tate Conjecture Proved for Products of Two Abelian Surfaces over Totally Real Fields
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Release:** `v201` (December 17, 2026)
+**Release:** `v201` (December 17, 2026)  
+**Zenodo Concept DOI:** [10.5281/zenodo.25318208](https://doi.org/10.5281/zenodo.25318208)
 
 This repository contains the frozen manuscript (`v201`), public LaTeX source, pure-Mathlib Lean 4 formalization companion (`lean/` and `comparator/`), and `TauCeti` deepening companion (`lean_tauceti/`) for *Strong Tate Conjecture Proved for Products of Two Abelian Surfaces over Totally Real Fields*.
 
@@ -18,8 +19,8 @@ This repository contains the frozen manuscript (`v201`), public LaTeX source, pu
 
 ## Lean 4 Verification Scope
 
-- **`lean/` & `comparator/` (`#95`):** Nine unconditional pure-Mathlib core engines (algebraic, group-theoretic, representation-theoretic, and Hodge-combinatorial steps), two constructive consistency witnesses, and four conditional paper-level assemblies of Theorems A–D and Proposition 6.4 (`0` custom axioms; checked with `lake comparator` using `nanoda 0.4.32`).
-- **`lean_tauceti/` (`#96`):** Twenty-seven unconditional proofs over `TauCeti` (`rev 040e460d`) discharging integral Brauer induction into linear characters of solvable subgroups, number-field Lemma 2.1 complex conjugation on arbitrary non-normal totally real fields, Galois tower descent `(5.6)` and `(6.2)`, Chebotarev density and successive prime selection, elliptic-curve Hasse/ordinary-reduction/11–43/quadratic-twist models, `q`-adic Hensel unit roots, and §5.5 CM-module pairwise surjectivity (`0` custom axioms).
+- **`lean/` & `comparator/`:** Nine unconditional pure-Mathlib core engines (algebraic, group-theoretic, representation-theoretic, and Hodge-combinatorial steps), two constructive consistency witnesses, and four conditional paper-level assemblies of Theorems A–D and Proposition 6.4 (`0` custom axioms; checked with `lake comparator` using `nanoda 0.4.32`).
+- **`lean_tauceti/`:** Twenty-seven unconditional proofs over `TauCeti` (`rev 040e460d`) discharging integral Brauer induction into linear characters of solvable subgroups, number-field Lemma 2.1 complex conjugation on arbitrary non-normal totally real fields, Galois tower descent `(5.6)` and `(6.2)`, Chebotarev density and successive prime selection, elliptic-curve Hasse/ordinary-reduction/11–43/quadratic-twist models, `q`-adic Hensel unit roots, and §5.5 CM-module pairwise surjectivity (`0` custom axioms).
 
 See [`lean/README.md`](lean/README.md), [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv), [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md), [`comparator/README.md`](comparator/README.md), and [`lean_tauceti/README.md`](lean_tauceti/README.md) for verification instructions and theorem-by-theorem scope disclosures.
 
