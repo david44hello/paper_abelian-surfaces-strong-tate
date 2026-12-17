@@ -1,0 +1,28 @@
+declaration	module	paper_ref	status	summary
+AbSurfStrongTateTauCeti.elementary_isSolvable	BrauerInductionDescent	Section 5.4	PROVED	Every elementary subgroup of a finite group is nilpotent and solvable
+AbSurfStrongTateTauCeti.character_mem_int_span_linear_nilpotent	BrauerInductionDescent	Section 5.4 [SeR]	PROVED	Integral Brauer induction into linear characters of nilpotent (solvable) subgroups
+AbSurfStrongTateTauCeti.brauer_signed_pairing_eq	BrauerInductionDescent	Section 5.4 eq. (5.7)	PROVED	Exact signed Frobenius-reciprocity pairing identity for induced class functions
+AbSurfStrongTateTauCeti.exists_solvable_brauer_pole_descent	BrauerInductionDescent	Section 5.4 eq. (5.7)	PROVED	Combined Brauer induction and Frobenius-reciprocity pole-order descent over solvable subgroups
+AbSurfStrongTateTauCeti.conj_complexConjugationAt_fixes_totallyReal	GaloisFieldTowers	Lemma 2.1	PROVED	Every conjugate of a ramified complex conjugation fixes every totally real intermediate field W (no normality on W)
+AbSurfStrongTateTauCeti.conjProducts_le_fixingSubgroup_totallyReal	GaloisFieldTowers	Lemma 2.1	PROVED	Normal subgroup of products of two conjugates of complex conjugation lies in Gal(L/W) for every totally real W
+AbSurfStrongTateTauCeti.galois_compositum_quotient_of_subgroup	GaloisFieldTowers	Section 5.4 eq. (5.6)	PROVED	Gal(K sup U_J / U_J) is a quotient of J for any normal K and J <= Gal(M/F)
+AbSurfStrongTateTauCeti.fixedField_inf_eq_bot_of_restrictNormal_surj	GaloisFieldTowers	Section 6.3 eq. (6.2)	PROVED	fixedField H inf D = bot whenever H surjects onto Gal(D/F)
+AbSurfStrongTateTauCeti.filteredChebotarev	ChebotarevAndSplitting	Section 2.1	PROVED	Density-one-filtered Chebotarev positive-density prime supply in any Frobenius conjugacy class
+AbSurfStrongTateTauCeti.freshFrobenius	ChebotarevAndSplitting	Section 2.1	PROVED	Fresh rational prime above arbitrary lower bound with prescribed Frobenius class outside a density-zero exceptional set
+AbSurfStrongTateTauCeti.splitAllReal	ChebotarevAndSplitting	Section 2.1	PROVED	Complex-conjugation Frobenius class splits completely in all totally real intermediate fields (normal or nonnormal)
+AbSurfStrongTateTauCeti.conjugationCongruence	ChebotarevAndSplitting	Section 2.1	PROVED	Complex-conjugation Frobenius prime satisfies q = -1 mod p in cyclotomic closure
+AbSurfStrongTateTauCeti.successivePrimes	ChebotarevAndSplitting	Section 2.1	PROVED	Arbitrarily long increasing prime list across history-dependent Galois closures with q > p^2 and q = -1 mod p
+AbSurfStrongTateTauCeti.classMarkers	ChebotarevAndSplitting	Section 2.3 & 6.4	PROVED	Chebotarev marker primes hitting every Frobenius conjugacy class in a finite Galois extension
+AbSurfStrongTateTauCeti.splittingForcesDisjoint	ChebotarevAndSplitting	Section 6.4	PROVED	Complete splitting of class-marker primes forces Galois linear disjointness
+AbSurfStrongTateTauCeti.legendreEquation	EllipticLocalModels	Section 2.3	PROVED	Weierstrass equation equivalence for Legendre curve y^2 = x(x - 1)(x - t)
+AbSurfStrongTateTauCeti.legendreInvariants	EllipticLocalModels	Section 2.3	PROVED	Exact discriminant and c4 invariants of Legendre curve
+AbSurfStrongTateTauCeti.rationalModel	EllipticLocalModels	Section 2.3	PROVED	Explicit rational curve lambda = -44 has v_11(lambda) = 1, v_11(Delta) = 2, unit c4, and lambda = -1 mod 43
+AbSurfStrongTateTauCeti.multiplicativeEleven	EllipticLocalModels	Section 2.3	PROVED	Minimal multiplicative reduction at 11 over Q_11 for the explicit rational curve
+AbSurfStrongTateTauCeti.traceModel	EllipticLocalModels	Section 2.1	PROVED	Any elliptic curve over F_q of trace p satisfies ordinarity, Hasse bound, and Frobenius polynomial X^2 - p X + q
+AbSurfStrongTateTauCeti.reduction43	EllipticLocalModels	Section 2.3	PROVED	Smooth trace-zero reduction at 43 with no F_7 rational root (forcing full SL2(F_7) image)
+AbSurfStrongTateTauCeti.traceEleven	EllipticLocalModels	Section 2.1	PROVED	Concrete ordinary elliptic curve witness y^2 = x^3 + x + 39 over F_131 with trace 11
+AbSurfStrongTateTauCeti.nonsquareTwistTrace	OppositeTraces	Section 2.1 eq. (2.2)	PROVED	Nonsquare quadratic twist negates Frobenius trace over every finite field of odd characteristic
+AbSurfStrongTateTauCeti.ordinaryTwistPair	OppositeTraces	Section 2.1 eq. (2.2)-(2.3)	PROVED	Quadratic twist of an ordinary curve remains ordinary with opposite Frobenius trace
+AbSurfStrongTateTauCeti.splitTrace	UnitRoots	Section 2.1 eq. (2.3)	PROVED	Hensel lifting yields unique q-adic integer unit root alpha and non-unit root beta of X^2 - p X + q
+AbSurfStrongTateTauCeti.oppositeUnitRoots	UnitRoots	Section 2.1 eq. (2.3)	PROVED	Quadratic twist produces opposite q-adic unit root -alpha with distinct mod-q reductions +/- p
+AbSurfStrongTateTauCeti.pairwiseFull	CMModules	Section 5.5	PROVED	Joint submodule of a finite family of simple modules with isotypic multiplicity <= 2 and full pairwise projections is full

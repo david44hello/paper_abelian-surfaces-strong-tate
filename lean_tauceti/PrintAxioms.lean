@@ -1,0 +1,59 @@
+-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+module
+
+public import AbSurfStrongTateTauCeti
+
+#check @AbSurfStrongTateTauCeti.elementary_isSolvable
+#print axioms AbSurfStrongTateTauCeti.elementary_isSolvable
+#check @AbSurfStrongTateTauCeti.character_mem_int_span_linear_nilpotent
+#print axioms AbSurfStrongTateTauCeti.character_mem_int_span_linear_nilpotent
+#check @AbSurfStrongTateTauCeti.brauer_signed_pairing_eq
+#print axioms AbSurfStrongTateTauCeti.brauer_signed_pairing_eq
+#check @AbSurfStrongTateTauCeti.exists_solvable_brauer_pole_descent
+#print axioms AbSurfStrongTateTauCeti.exists_solvable_brauer_pole_descent
+#check @AbSurfStrongTateTauCeti.conj_complexConjugationAt_fixes_totallyReal
+#print axioms AbSurfStrongTateTauCeti.conj_complexConjugationAt_fixes_totallyReal
+#check @AbSurfStrongTateTauCeti.conjProducts_le_fixingSubgroup_totallyReal
+#print axioms AbSurfStrongTateTauCeti.conjProducts_le_fixingSubgroup_totallyReal
+#check @AbSurfStrongTateTauCeti.galois_compositum_quotient_of_subgroup
+#print axioms AbSurfStrongTateTauCeti.galois_compositum_quotient_of_subgroup
+#check @AbSurfStrongTateTauCeti.fixedField_inf_eq_bot_of_restrictNormal_surj
+#print axioms AbSurfStrongTateTauCeti.fixedField_inf_eq_bot_of_restrictNormal_surj
+#check @AbSurfStrongTateTauCeti.filteredChebotarev
+#print axioms AbSurfStrongTateTauCeti.filteredChebotarev
+#check @AbSurfStrongTateTauCeti.freshFrobenius
+#print axioms AbSurfStrongTateTauCeti.freshFrobenius
+#check @AbSurfStrongTateTauCeti.splitAllReal
+#print axioms AbSurfStrongTateTauCeti.splitAllReal
+#check @AbSurfStrongTateTauCeti.conjugationCongruence
+#print axioms AbSurfStrongTateTauCeti.conjugationCongruence
+#check @AbSurfStrongTateTauCeti.successivePrimes
+#print axioms AbSurfStrongTateTauCeti.successivePrimes
+#check @AbSurfStrongTateTauCeti.classMarkers
+#print axioms AbSurfStrongTateTauCeti.classMarkers
+#check @AbSurfStrongTateTauCeti.splittingForcesDisjoint
+#print axioms AbSurfStrongTateTauCeti.splittingForcesDisjoint
+#check @AbSurfStrongTateTauCeti.legendreEquation
+#print axioms AbSurfStrongTateTauCeti.legendreEquation
+#check @AbSurfStrongTateTauCeti.legendreInvariants
+#print axioms AbSurfStrongTateTauCeti.legendreInvariants
+#check @AbSurfStrongTateTauCeti.rationalModel
+#print axioms AbSurfStrongTateTauCeti.rationalModel
+#check @AbSurfStrongTateTauCeti.multiplicativeEleven
+#print axioms AbSurfStrongTateTauCeti.multiplicativeEleven
+#check @AbSurfStrongTateTauCeti.traceModel
+#print axioms AbSurfStrongTateTauCeti.traceModel
+#check @AbSurfStrongTateTauCeti.reduction43
+#print axioms AbSurfStrongTateTauCeti.reduction43
+#check @AbSurfStrongTateTauCeti.traceEleven
+#print axioms AbSurfStrongTateTauCeti.traceEleven
+#check @AbSurfStrongTateTauCeti.nonsquareTwistTrace
+#print axioms AbSurfStrongTateTauCeti.nonsquareTwistTrace
+#check @AbSurfStrongTateTauCeti.ordinaryTwistPair
+#print axioms AbSurfStrongTateTauCeti.ordinaryTwistPair
+#check @AbSurfStrongTateTauCeti.pairwiseFull
+#print axioms AbSurfStrongTateTauCeti.pairwiseFull
+#check @AbSurfStrongTateTauCeti.splitTrace
+#print axioms AbSurfStrongTateTauCeti.splitTrace
+#check @AbSurfStrongTateTauCeti.oppositeUnitRoots
+#print axioms AbSurfStrongTateTauCeti.oppositeUnitRoots

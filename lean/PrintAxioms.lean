@@ -1,0 +1,35 @@
+-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+module
+
+public import AbSurfStrongTate
+
+#check @AbSurfStrongTate.sec_1_3_monodromy_and_cyclic_det
+#print axioms AbSurfStrongTate.sec_1_3_monodromy_and_cyclic_det
+#check @AbSurfStrongTate.lem_2_1_conjugation_persistence_and_local_lift
+#print axioms AbSurfStrongTate.lem_2_1_conjugation_persistence_and_local_lift
+#check @AbSurfStrongTate.sec_2_2_goursat_psl2_joint_image
+#print axioms AbSurfStrongTate.sec_2_2_goursat_psl2_joint_image
+#check @AbSurfStrongTate.sec_3_3_and_4_2_4_4_representation_engines
+#print axioms AbSurfStrongTate.sec_3_3_and_4_2_4_4_representation_engines
+#check @AbSurfStrongTate.sec_5_4_galois_brauer_pole_descent
+#print axioms AbSurfStrongTate.sec_5_4_galois_brauer_pole_descent
+#check @AbSurfStrongTate.sec_5_5_d4_cycle_lemma_and_sharp_obstruction
+#print axioms AbSurfStrongTate.sec_5_5_d4_cycle_lemma_and_sharp_obstruction
+#check @AbSurfStrongTate.sec_6_2_alternating_section_exclusion
+#print axioms AbSurfStrongTate.sec_6_2_alternating_section_exclusion
+#check @AbSurfStrongTate.sec_6_3_sylow2_disjointness
+#print axioms AbSurfStrongTate.sec_6_3_sylow2_disjointness
+#check @AbSurfStrongTate.sec_6_4_unbounded_fitting_height_semidirect
+#print axioms AbSurfStrongTate.sec_6_4_unbounded_fitting_height_semidirect
+#check @AbSurfStrongTate.thm_A_and_thm_B_stable_potential_automorphy_and_lifts
+#print axioms AbSurfStrongTate.thm_A_and_thm_B_stable_potential_automorphy_and_lifts
+#check @AbSurfStrongTate.thm_C_strong_tate_products_and_sharp_d4
+#print axioms AbSurfStrongTate.thm_C_strong_tate_products_and_sharp_d4
+#check @AbSurfStrongTate.thm_D_universal_odd_degree_tower
+#print axioms AbSurfStrongTate.thm_D_universal_odd_degree_tower
+#check @AbSurfStrongTate.prop_6_4_mixed_signature_unbounded_fitting_height
+#print axioms AbSurfStrongTate.prop_6_4_mixed_signature_unbounded_fitting_height
+#check @AbSurfStrongTate.nv_stable_lifting_and_tower_interfaces
+#print axioms AbSurfStrongTate.nv_stable_lifting_and_tower_interfaces
+#check @AbSurfStrongTate.nv_strong_tate_and_cycle_interfaces
+#print axioms AbSurfStrongTate.nv_strong_tate_and_cycle_interfaces

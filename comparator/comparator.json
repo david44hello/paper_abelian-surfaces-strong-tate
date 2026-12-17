@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AbSurfStrongTate",
+  "definition_names": [],
+  "theorem_names": [
+    "AbSurfStrongTate.sec_1_3_monodromy_and_cyclic_det",
+    "AbSurfStrongTate.lem_2_1_conjugation_persistence_and_local_lift",
+    "AbSurfStrongTate.sec_2_2_goursat_psl2_joint_image",
+    "AbSurfStrongTate.sec_3_3_and_4_2_4_4_representation_engines",
+    "AbSurfStrongTate.sec_5_4_galois_brauer_pole_descent",
+    "AbSurfStrongTate.sec_5_5_d4_cycle_lemma_and_sharp_obstruction",
+    "AbSurfStrongTate.sec_6_2_alternating_section_exclusion",
+    "AbSurfStrongTate.sec_6_3_sylow2_disjointness",
+    "AbSurfStrongTate.sec_6_4_unbounded_fitting_height_semidirect",
+    "AbSurfStrongTate.thm_A_and_thm_B_stable_potential_automorphy_and_lifts",
+    "AbSurfStrongTate.thm_C_strong_tate_products_and_sharp_d4",
+    "AbSurfStrongTate.thm_D_universal_odd_degree_tower",
+    "AbSurfStrongTate.prop_6_4_mixed_signature_unbounded_fitting_height"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
